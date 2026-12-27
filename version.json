@@ -1,0 +1,7 @@
+{
+  "version": "1.0.1",
+  "url": "https://raw.githubusercontent.com/Hudaaudios/tarno-ota/main/vortex-24.bin",
+  "size": 1372272,
+  "sha256": "a7f77f3554d153d13dfe39ca040557e3a2c5ce8cd008025876a068a981f4577c",
+  "notes": "Fix swap input A/B PCB2 (PCM1808 pin 14)"
+}
