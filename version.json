@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "url": "https://raw.githubusercontent.com/Hudaaudios/tarno-ota/main/vortex-24.bin",
-  "size": 1374112,
-  "sha256": "afe6b12738ab1922c7300e6ab9f3b5ada5a96b267ee22778b26483e0be42dd7e",
-  "notes": "Fix swap IN A/B, tema Amber, Menu Opsi A, EQ/IN flow, Limiter 3 VU"
+  "size": 1374032,
+  "sha256": "2cd20fe10e61fc705e422c2657ea95b73b6a9af26935f4ebe41a0436ff21856e",
+  "notes": "Tema Soft Dark ST7735, marquee oranye, EQ highlight BAND"
 }
